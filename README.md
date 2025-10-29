@@ -37,3 +37,5 @@ Capture and analyze network traffic to understand protocol communication includi
 
 ## Conclusion
 Wireshark allows detailed inspection of network traffic, including protocols, IP addresses, and communication flows. This lab demonstrates how to capture, filter, and analyze packets effectively.
+
+[View Full Project on GitHub](https://github.com/LizRach/wireshark-lab)
